@@ -3,7 +3,7 @@ import os
 from heroku3 import from_key
 from pyrogram import Client
 
-API_ID = int(os.environ.get("API_ID", "6"))
+API_ID = int(os.environ.get("API_ID", "7717799"))
 API_HASH = os.environ.get("API_HASH", "REMOVED")
 BOT_TOKEN = os.environ.get("BOT_TOKEN", None)
 ARQ_API_KEY = "REMOVED" 
