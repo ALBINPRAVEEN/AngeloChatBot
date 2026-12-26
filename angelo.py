@@ -67,7 +67,7 @@ async def type_and_send(message):
 @bot.on_message(filters.command("owner") & ~filters.edited)
 async def repo(_, message):
     await message.reply_text(
-        "[Owner](https://albinpraveen.ml)"
+        "[Owner](https://albinpraveen.com)"
         + " | [Contact](t.me/i_am_albin_praveen)",
         disable_web_page_preview=True,
     )
@@ -76,7 +76,7 @@ async def repo(_, message):
 @bot.on_message(filters.command("boss") & ~filters.edited)
 async def repo(_, message):
     await message.reply_text(
-        "[Owner](https://albinpraveen.ml)"
+        "[Owner](https://albinpraveen.com)"
         + " | [Contact](t.me/i_am_albin_praveen)",
         disable_web_page_preview=True,
     )
@@ -128,7 +128,7 @@ async def chatpm(_, message):
 
 @bot.on_message(filters.command("start") & ~filters.edited)
 async def startt(_, message):
-    await message.reply_text("Hi, I'm Alive ╮(. ❛ ᴗ ❛.)╭ I am a AI chat bot made by ALBINPRAVEEN.You can chat with me .Learn more about the developer: https://albinpraveen.ml")
+    await message.reply_text("Hi, I'm Alive ╮(. ❛ ᴗ ❛.)╭ I am a AI chat bot made by ALBINPRAVEEN.You can chat with me .Learn more about the developer: https://albinpraveen.com")
 
 
 async def main():
