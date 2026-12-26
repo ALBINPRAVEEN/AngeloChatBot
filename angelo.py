@@ -20,7 +20,7 @@ luna = Client(
     ":memory:",
     bot_token=bot_token,
     api_id=6,
-    api_hash="REMOVED",
+    api_hash="",
 )
 
 bot_id = int(bot_token.split(":")[0])
